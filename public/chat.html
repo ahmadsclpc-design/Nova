@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ChatApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Public Chat</h2>
+</header>
+
+<div id="messages"></div>
+
+<div id="input-area">
+    <input id="messageInput" type="text" placeholder="Type a message">
+    <button id="sendBtn">Send</button>
+    <button id="voiceBtn">🎤</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
